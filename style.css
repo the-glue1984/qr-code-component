@@ -22,8 +22,6 @@ body {
 	 width:100%;
 	 border-radius:20px;
 	
-	
-	
 }
 
 .container {
@@ -44,7 +42,8 @@ p  {
 
 }
 
-
+ .attribution { font-size: 0.6875rem; text-align: center; }
+  .attribution a { color: hsl(228, 45%, 44%); }
 
 
 
