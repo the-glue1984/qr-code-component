@@ -12,7 +12,8 @@ body {
 }
 
 .qr-code {
-	width:290px;
+	width: 100%;
+	max-width:290px;
 	
 	
 }
